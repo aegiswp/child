@@ -1,5 +1,10 @@
 # Aegis Child Theme
 
+[![CodeQL](https://github.com/aegiswp/child/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/aegiswp/child/actions/workflows/github-code-scanning/codeql)
+![License: GPL-2.0-or-later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
+![Requires WordPress 7.0+](https://img.shields.io/badge/WordPress-7.0%2B-21759b)
+![Requires PHP 8.1+](https://img.shields.io/badge/PHP-8.1%2B-777bb4)
+
 Welcome to the Aegis Child Theme repository.
 
 Aegis Child is the blank canvas of the Aegis framework: clean by default, built for precise overrides, and ready for production customization.
